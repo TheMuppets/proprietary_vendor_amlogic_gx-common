@@ -2143,9 +2143,9 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libc++",
+                "libdl",
                 "libc",
                 "libm",
-                "libdl",
             ],
         },
     },
