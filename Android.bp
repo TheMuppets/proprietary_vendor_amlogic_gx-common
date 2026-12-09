@@ -2284,6 +2284,44 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libwvhidl",
+    owner: "amlogic",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libwvhidl.so",
+            ],
+            shared_libs: [
+                "android.hardware.drm@1.0",
+                "android.hardware.drm@1.1",
+                "android.hardware.drm@1.2",
+                "android.hardware.drm@1.3",
+                "android.hardware.drm@1.4",
+                "android.hidl.memory@1.0",
+                "libbase",
+                "libcrypto",
+                "libcutils",
+                "libhidlbase",
+                "libhidlmemory",
+                "liblog",
+                "libprotobuf-cpp-lite-3.9.1-vendorcompat",
+                "libutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libbalance",
     owner: "amlogic",
     strip: {
@@ -2745,14 +2783,6 @@ cc_prebuilt_library_shared {
     device_specific: true,
 }
 
-prebuilt_apex {
-    name: "com.google.android.widevine.nonupdatable",
-    owner: "amlogic",
-    src: "proprietary/vendor/apex/com.google.android.widevine.nonupdatable.apex",
-    filename: "com.google.android.widevine.nonupdatable.apex",
-    soc_specific: true,
-}
-
 prebuilt_etc_xml {
     name: "android.hardware.graphics.composer@3.2-service.droidlogic.xml",
     owner: "amlogic",
@@ -2811,6 +2841,15 @@ prebuilt_etc_xml {
     name: "dumpstate-default.droidlogic.xml",
     owner: "amlogic",
     src: "proprietary/vendor/etc/vintf/manifest/dumpstate-default.droidlogic.xml",
+    filename_from_src: true,
+    sub_dir: "vintf/manifest",
+    soc_specific: true,
+}
+
+prebuilt_etc_xml {
+    name: "manifest_android.hardware.drm@1.4-service.widevine.xml",
+    owner: "amlogic",
+    src: "proprietary/vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.4-service.widevine.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     soc_specific: true,
@@ -2904,6 +2943,42 @@ cc_prebuilt_binary {
                 "android.hardware.bluetooth@1.0-impl",
                 "android.hardware.bluetooth@1.1",
                 "android.hardware.bluetooth@1.0",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    relative_install_path: "hw",
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "android.hardware.drm@1.4-service.widevine",
+    owner: "amlogic",
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/bin/hw/android.hardware.drm@1.4-service.widevine",
+            ],
+            shared_libs: [
+                "android.hardware.drm@1.0",
+                "android.hardware.drm@1.1",
+                "android.hardware.drm@1.2",
+                "android.hardware.drm@1.3",
+                "libbase",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libbinder",
+                "android.hardware.drm@1.4",
+                "libwvhidl",
                 "libc++",
                 "libc",
                 "libm",

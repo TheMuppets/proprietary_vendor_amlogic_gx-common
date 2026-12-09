@@ -18,6 +18,7 @@ PRODUCT_COPY_FILES += \
     vendor/amlogic/gx-common/proprietary/vendor/etc/gralloc/vpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/vpu.xml \
     vendor/amlogic/gx-common/proprietary/vendor/etc/init/android.hardware.audio.service-droidlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.audio.service-droidlogic.rc \
     vendor/amlogic/gx-common/proprietary/vendor/etc/init/android.hardware.bluetooth@1.1-service-droidlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@1.1-service-droidlogic.rc \
+    vendor/amlogic/gx-common/proprietary/vendor/etc/init/android.hardware.drm@1.4-service.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.4-service.widevine.rc \
     vendor/amlogic/gx-common/proprietary/vendor/etc/init/android.hardware.graphics.allocator@4.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator@4.0-service.rc \
     vendor/amlogic/gx-common/proprietary/vendor/etc/init/android.hardware.graphics.composer@3.2-service.droidlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.composer@3.2-service.droidlogic.rc \
     vendor/amlogic/gx-common/proprietary/vendor/etc/init/android.hardware.media.c2@1.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.c2@1.2-service.rc \
@@ -123,6 +124,7 @@ PRODUCT_PACKAGES += \
     libvendor_c2componentstore \
     libvideotunnel \
     libvp_hevc_codec_new \
+    libwvhidl \
     libbalance \
     libdpe \
     libhpeqwrapper \
@@ -139,7 +141,6 @@ PRODUCT_PACKAGES += \
     vendor.amlogic.hardware.tvserver@1.0 \
     libHwAudio_dcvdec \
     libHwAudio_dtshd \
-    com.google.android.widevine.nonupdatable \
     android.hardware.graphics.composer@3.2-service.droidlogic.xml \
     android.hardware.media.c2@1.2-service.xml \
     android.hardware.tv.hdmi.cec-service.droidlogic.xml \
@@ -147,12 +148,14 @@ PRODUCT_PACKAGES += \
     android.hardware.usb-service.xml \
     android.hardware.usb.gadget-service.xml \
     dumpstate-default.droidlogic.xml \
+    manifest_android.hardware.drm@1.4-service.widevine.xml \
     memtrack-amlogic.xml \
     thermal.xml \
     vendor.amlogic.hardware.screencontrol@1.0.xml \
     android.hardware.fastboot-service.amlogic.xml \
     android.hardware.audio.service-droidlogic \
     android.hardware.bluetooth@1.1-service-droidlogic \
+    android.hardware.drm@1.4-service.widevine \
     android.hardware.dumpstate-service.droidlogic \
     android.hardware.graphics.allocator@4.0-service \
     android.hardware.graphics.composer@3.2-service.droidlogic \
