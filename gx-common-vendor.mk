@@ -98,7 +98,6 @@ PRODUCT_PACKAGES += \
     libscreencontrolservice \
     libsonic_ext \
     libsystemcontrolservice \
-    libteec \
     libvendor_c2common \
     libvendor_c2componentstore \
     libvideotunnel \
