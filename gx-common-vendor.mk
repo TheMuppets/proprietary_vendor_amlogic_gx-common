@@ -23,8 +23,6 @@ PRODUCT_COPY_FILES += \
     vendor/amlogic/gx-common/proprietary/vendor/etc/init/android.hardware.media.c2@1.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.c2@1.2-service.rc \
     vendor/amlogic/gx-common/proprietary/vendor/etc/init/android.hardware.tv.hdmi.cec-service.droidlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.tv.hdmi.cec-service.droidlogic.rc \
     vendor/amlogic/gx-common/proprietary/vendor/etc/init/android.hardware.tv.hdmi.connection-service.droidlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.tv.hdmi.connection-service.droidlogic.rc \
-    vendor/amlogic/gx-common/proprietary/vendor/etc/init/android.hardware.usb-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.usb-service.rc \
-    vendor/amlogic/gx-common/proprietary/vendor/etc/init/android.hardware.usb.gadget-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.usb.gadget-service.rc \
     vendor/amlogic/gx-common/proprietary/vendor/etc/init/bluetooth.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/bluetooth.rc \
     vendor/amlogic/gx-common/proprietary/vendor/etc/init/irblaster1.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/irblaster1.rc \
     vendor/amlogic/gx-common/proprietary/vendor/etc/init/modules_load.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/modules_load.rc \
@@ -139,8 +137,6 @@ PRODUCT_PACKAGES += \
     android.hardware.media.c2@1.2-service.xml \
     android.hardware.tv.hdmi.cec-service.droidlogic.xml \
     android.hardware.tv.hdmi.connection-service.droidlogic.xml \
-    android.hardware.usb-service.xml \
-    android.hardware.usb.gadget-service.xml \
     manifest_android.hardware.drm@1.4-service.widevine.xml \
     vendor.amlogic.hardware.screencontrol@1.0.xml \
     android.hardware.audio.service-droidlogic \
@@ -151,8 +147,6 @@ PRODUCT_PACKAGES += \
     android.hardware.media.c2@1.2-service \
     android.hardware.tv.hdmi.cec-service.droidlogic \
     android.hardware.tv.hdmi.connection-service.droidlogic \
-    android.hardware.usb-service.droidlogic \
-    android.hardware.usb.gadget-service.droidlogic \
     modules_load \
     remotecfg \
     resmanload \
