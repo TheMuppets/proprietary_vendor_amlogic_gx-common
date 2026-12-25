@@ -32,7 +32,6 @@ PRODUCT_COPY_FILES += \
     vendor/amlogic/gx-common/proprietary/vendor/etc/init/screencontrol.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/screencontrol.rc \
     vendor/amlogic/gx-common/proprietary/vendor/etc/init/sysfs_permissions.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/sysfs_permissions.rc \
     vendor/amlogic/gx-common/proprietary/vendor/etc/init/systemcontrol.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/systemcontrol.rc \
-    vendor/amlogic/gx-common/proprietary/vendor/etc/init/thermal.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/thermal.rc \
     vendor/amlogic/gx-common/proprietary/vendor/etc/permissions/android.software.cant_save_state.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.cant_save_state.xml \
     vendor/amlogic/gx-common/proprietary/vendor/etc/remote.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/remote.cfg \
     vendor/amlogic/gx-common/proprietary/vendor/etc/remote.tab1:$(TARGET_COPY_OUT_VENDOR)/etc/remote.tab1 \
@@ -45,7 +44,6 @@ PRODUCT_COPY_FILES += \
     vendor/amlogic/gx-common/proprietary/vendor/etc/seccomp_policy/mediacodec.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/mediacodec.policy \
     vendor/amlogic/gx-common/proprietary/vendor/etc/seccomp_policy/mediaextractor.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/mediaextractor.policy \
     vendor/amlogic/gx-common/proprietary/vendor/etc/seccomp_policy/mediaswcodec.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/mediaswcodec.policy \
-    vendor/amlogic/gx-common/proprietary/vendor/etc/thermal_info_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/thermal_info_config.json \
     vendor/amlogic/gx-common/proprietary/vendor/lib/firmware/video/video_ucode.bin:$(TARGET_COPY_OUT_VENDOR)/lib/firmware/video/video_ucode.bin
 
 PRODUCT_PACKAGES += \
@@ -144,7 +142,6 @@ PRODUCT_PACKAGES += \
     android.hardware.usb-service.xml \
     android.hardware.usb.gadget-service.xml \
     manifest_android.hardware.drm@1.4-service.widevine.xml \
-    thermal.xml \
     vendor.amlogic.hardware.screencontrol@1.0.xml \
     android.hardware.audio.service-droidlogic \
     android.hardware.bluetooth@1.1-service-droidlogic \
@@ -152,7 +149,6 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.allocator@4.0-service \
     android.hardware.graphics.composer@3.2-service.droidlogic \
     android.hardware.media.c2@1.2-service \
-    android.hardware.thermal-service.droidlogic \
     android.hardware.tv.hdmi.cec-service.droidlogic \
     android.hardware.tv.hdmi.connection-service.droidlogic \
     android.hardware.usb-service.droidlogic \
