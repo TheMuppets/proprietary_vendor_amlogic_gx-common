@@ -66,10 +66,6 @@ PRODUCT_PACKAGES += \
     libaml_hal_lcd \
     libaml_hal_ld \
     libamladecs \
-    libamlaudiohal.7.0 \
-    libamlaudiohal@7.0 \
-    libamlaudiohal_deathhandler@7.0 \
-    libamlmediautils@7.0 \
     libamlparser \
     libamlresampler \
     libamlspeed \
